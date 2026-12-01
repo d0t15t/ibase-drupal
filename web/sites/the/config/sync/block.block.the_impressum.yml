@@ -1,0 +1,28 @@
+uuid: b33369f7-9844-4020-959f-2c938a112bcc
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:custom:80ea49d7-7f79-4419-baf2-46aa4c57e697'
+  module:
+    - block_content
+    - system
+  theme:
+    - the
+id: the_impressum
+theme: the
+region: footer
+weight: -5
+provider: null
+plugin: 'block_content:80ea49d7-7f79-4419-baf2-46aa4c57e697'
+settings:
+  id: 'block_content:80ea49d7-7f79-4419-baf2-46aa4c57e697'
+  label: Impressum
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: /impressum

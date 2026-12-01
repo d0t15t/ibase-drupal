@@ -1,11 +1,11 @@
-uuid: 268ddedd-1470-4c4c-909c-6c2e15fc4a10
-langcode: de
+uuid: 27068a84-6f49-4d97-a485-84bce5183f30
+langcode: en
 status: false
 dependencies:
   module:
     - node
 _core:
-  default_config_hash: 6GCOQ-jP2RbdbHA5YWQ6bT8CfGbqrBYKOSC_XY4E3ZM
+  default_config_hash: d8wBEm7XvJ6H3S0IneDD9PfTBklPIH7GMpxElVemPf8
 id: node.search_result
 label: 'Search result highlighting input'
 description: ''

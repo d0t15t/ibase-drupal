@@ -11,7 +11,7 @@ dependencies:
 id: the_newslettersignupblock
 theme: the
 region: footer
-weight: 0
+weight: -6
 provider: null
 plugin: 'block_content:8da42d63-3b21-48e4-ac56-1de01eee7c00'
 settings:

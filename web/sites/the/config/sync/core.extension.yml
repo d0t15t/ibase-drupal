@@ -97,6 +97,8 @@ module:
   rh_media: 0
   rh_taxonomy: 0
   search: 0
+  search_help: 0
+  search_node: 0
   serialization: 0
   shortcut: 0
   simple_sitemap: 0

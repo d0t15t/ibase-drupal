@@ -123,7 +123,7 @@ content:
       selection_mode: selection_append
     third_party_settings:
       limited_field_widgets:
-        limit_values: '0'
+        limit_values: 0
   field_history:
     type: text_textarea
     weight: 16
@@ -176,6 +176,11 @@ content:
     region: content
     settings:
       display_label: true
+    third_party_settings: {  }
+  simple_sitemap:
+    weight: 10
+    region: content
+    settings: {  }
     third_party_settings: {  }
   status:
     type: boolean_checkbox

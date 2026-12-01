@@ -1,8 +1,9 @@
+uuid: 1672d456-195c-4667-84a3-14605e041f99
 langcode: de
 status: true
 dependencies:
   module:
-    - help
+    - search_help
 id: help_search
 label: Help
 path: help

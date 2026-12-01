@@ -143,7 +143,7 @@ content:
       selection_mode: selection_append
     third_party_settings:
       limited_field_widgets:
-        limit_values: '0'
+        limit_values: 0
   field_images:
     type: entity_browser_entity_reference
     weight: 2
@@ -160,7 +160,12 @@ content:
       selection_mode: selection_append
     third_party_settings:
       limited_field_widgets:
-        limit_values: '0'
+        limit_values: 0
+  simple_sitemap:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
   title:
     type: string_textfield
     weight: 0

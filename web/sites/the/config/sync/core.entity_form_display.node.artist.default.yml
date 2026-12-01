@@ -199,7 +199,7 @@ content:
       selection_mode: selection_append
     third_party_settings:
       limited_field_widgets:
-        limit_values: '0'
+        limit_values: 0
   field_bank_information:
     type: string_textarea
     weight: 20
@@ -280,6 +280,7 @@ content:
         generational: Generational
         credentials: Credentials
       widget_layout: stacked
+      wrapper_type: container
       show_component_required_marker: false
       flag_required_input: false
       credentials_inline: false
@@ -313,6 +314,7 @@ content:
         generational: Generational
         credentials: Credentials
       widget_layout: stacked
+      wrapper_type: container
       show_component_required_marker: false
       flag_required_input: false
       credentials_inline: false
@@ -384,9 +386,9 @@ content:
     third_party_settings: {  }
   simple_sitemap:
     weight: 10
+    region: content
     settings: {  }
     third_party_settings: {  }
-    region: content
   status:
     type: boolean_checkbox
     weight: 10

@@ -319,7 +319,7 @@ content:
       selection_mode: selection_append
     third_party_settings:
       limited_field_widgets:
-        limit_values: '0'
+        limit_values: 0
   field_gallery_reference_number:
     type: string_textfield
     weight: 9
@@ -355,7 +355,7 @@ content:
       selection_mode: selection_append
     third_party_settings:
       limited_field_widgets:
-        limit_values: '0'
+        limit_values: 0
   field_info:
     type: text_textarea
     weight: 15
@@ -493,6 +493,11 @@ content:
     region: content
     settings:
       display_label: true
+    third_party_settings: {  }
+  simple_sitemap:
+    weight: 10
+    region: content
+    settings: {  }
     third_party_settings: {  }
   status:
     type: boolean_checkbox
