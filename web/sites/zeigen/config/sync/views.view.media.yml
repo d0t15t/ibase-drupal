@@ -11,9 +11,9 @@ dependencies:
 _core:
   default_config_hash: mF_CA96Q4unIl78LRoLKR5YPUDGdxn0wbSqyUbvrQjc
 id: media
-label: Medien
+label: Media
 module: views
-description: 'Medien finden und verwalten.'
+description: 'Find and manage media.'
 tag: ''
 base_table: media_field_data
 base_field: mid
@@ -24,7 +24,7 @@ display:
     display_plugin: default
     position: 0
     display_options:
-      title: Medien
+      title: Media
       fields:
         media_bulk_form:
           id: media_bulk_form
@@ -76,7 +76,7 @@ display:
           hide_empty: false
           empty_zero: false
           hide_alter_empty: true
-          action_title: Aktion
+          action_title: Action
           include_exclude: exclude
           selected_actions: {  }
         thumbnail__target_id:
@@ -89,7 +89,7 @@ display:
           entity_type: media
           entity_field: thumbnail
           plugin_id: field
-          label: Miniaturbild
+          label: Thumbnail
           exclude: false
           alter:
             alter_text: false
@@ -269,7 +269,7 @@ display:
           entity_type: media
           entity_field: uid
           plugin_id: field
-          label: Autor
+          label: Author
           exclude: false
           alter:
             alter_text: false
@@ -379,8 +379,8 @@ display:
           type: boolean
           settings:
             format: custom
-            format_custom_false: 'Nicht veröffentlicht'
-            format_custom_true: Veröffentlicht
+            format_custom_false: Unpublished
+            format_custom_true: Published
           group_column: value
           group_columns: {  }
           group_rows: true
@@ -401,7 +401,7 @@ display:
           entity_type: media
           entity_field: changed
           plugin_id: field
-          label: Aktualisiert
+          label: Updated
           exclude: false
           alter:
             alter_text: false
@@ -542,7 +542,7 @@ display:
           admin_label: ''
           entity_type: media
           plugin_id: entity_operations
-          label: Aktionen
+          label: Operations
           exclude: false
           alter:
             alter_text: false
@@ -595,16 +595,16 @@ display:
           tags:
             next: 'Nächste Seite ›'
             previous: '‹ Vorherige Seite'
-            first: '« Anfang'
-            last: 'Ende »'
+            first: '« First'
+            last: 'Last »'
           expose:
             items_per_page: false
-            items_per_page_label: 'Elemente pro Seite'
+            items_per_page_label: 'Items per page'
             items_per_page_options: '5, 10, 25, 50'
             items_per_page_options_all: false
-            items_per_page_options_all_label: '- Alle -'
+            items_per_page_options_all_label: '- All -'
             offset: false
-            offset_label: Versatz
+            offset_label: Offset
           quantity: 9
       exposed_form:
         type: basic
@@ -633,7 +633,7 @@ display:
           admin_label: ''
           plugin_id: text_custom
           empty: true
-          content: 'Keine Medien verfügbar.'
+          content: 'No media available.'
           tokenize: false
       sorts:
         created:
@@ -776,11 +776,11 @@ display:
             default_group_multiple: {  }
             group_items:
               1:
-                title: Veröffentlicht
+                title: Published
                 operator: '='
                 value: '1'
               2:
-                title: 'Nicht veröffentlicht'
+                title: Unpublished
                 operator: '='
                 value: '0'
         status_extra:
@@ -838,7 +838,7 @@ display:
           exposed: true
           expose:
             operator_id: langcode_op
-            label: Sprache
+            label: Language
             description: ''
             use_operator: false
             operator: langcode_op
@@ -953,7 +953,7 @@ display:
       tags: {  }
   media_page_list:
     id: media_page_list
-    display_title: Medien
+    display_title: Media
     display_plugin: page
     position: 1
     display_options:
@@ -962,7 +962,7 @@ display:
       path: admin/content/media
       menu:
         type: tab
-        title: Medien
+        title: Media
         description: ''
         weight: 0
         expanded: false

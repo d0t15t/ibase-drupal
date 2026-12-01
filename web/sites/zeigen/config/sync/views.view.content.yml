@@ -177,7 +177,7 @@ display:
           entity_type: user
           entity_field: name
           plugin_id: field
-          label: Autor
+          label: Author
           exclude: false
           alter:
             alter_text: false
@@ -208,8 +208,8 @@ display:
           type: boolean
           settings:
             format: custom
-            format_custom_false: 'Nicht veröffentlicht'
-            format_custom_true: Veröffentlicht
+            format_custom_false: Unpublished
+            format_custom_true: Published
         changed:
           id: changed
           table: node_field_data
@@ -217,7 +217,7 @@ display:
           entity_type: node
           entity_field: changed
           plugin_id: field
-          label: Aktualisiert
+          label: Updated
           exclude: false
           alter:
             alter_text: false
@@ -249,7 +249,7 @@ display:
           group_type: group
           admin_label: ''
           plugin_id: entity_operations
-          label: Aktionen
+          label: Operations
           exclude: false
           alter:
             alter_text: false
@@ -299,8 +299,8 @@ display:
           tags:
             next: 'Nächste Seite ›'
             previous: '‹ Vorherige Seite'
-            first: '« Anfang'
-            last: 'Ende »'
+            first: '« First'
+            last: 'Last »'
       exposed_form:
         type: basic
         options:
@@ -450,11 +450,11 @@ display:
             default_group_multiple: {  }
             group_items:
               1:
-                title: Veröffentlicht
+                title: Published
                 operator: '='
                 value: '1'
               2:
-                title: 'Nicht veröffentlicht'
+                title: Unpublished
                 operator: '='
                 value: '0'
         langcode:
@@ -473,7 +473,7 @@ display:
           exposed: true
           expose:
             operator_id: langcode_op
-            label: Sprache
+            label: Language
             description: ''
             use_operator: false
             operator: langcode_op

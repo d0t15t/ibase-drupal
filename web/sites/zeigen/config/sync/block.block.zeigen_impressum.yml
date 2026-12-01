@@ -1,0 +1,24 @@
+uuid: 0512e04a-1d51-4695-9f18-17fc435c682b
+langcode: de
+status: true
+dependencies:
+  content:
+    - 'block_content:custom:836395e8-9908-4b73-a2d4-33f27a171d1e'
+  module:
+    - block_classes
+    - block_content
+  theme:
+    - zeigen
+id: zeigen_impressum
+theme: zeigen
+region: footer
+weight: 0
+provider: null
+plugin: 'block_content:836395e8-9908-4b73-a2d4-33f27a171d1e'
+settings:
+  id: 'block_content:836395e8-9908-4b73-a2d4-33f27a171d1e'
+  label: Impressum
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility: {  }
